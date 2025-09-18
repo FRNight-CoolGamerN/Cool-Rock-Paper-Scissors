@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cool Rock Paper Scissors</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Cool Rock Paper Scissors</h1>
+        <div class="game">
+            <div class="opponent">
+                <h2>Opponent's Item</h2>
+                <div id="opponent-item-name">Rock</div>
+                <div class="item-image-container" id="opponent-item-image-container">
+                    <img id="opponent-item-image" src="https://via.placeholder.com/300" alt="Opponent's item">
+                </div>
+            </div>
+            <div class="player">
+                <h2>Your Item</h2>
+                <div class="input-area">
+                    <input type="text" id="player-input" placeholder="Enter your item...">
+                    <button id="go-button">Go</button>
+                </div>
+                <div class="item-image-container" id="player-item-image-container" style="display: none;">
+                     <img id="player-item-image" src="https://via.placeholder.com/300" alt="Player's item">
+                </div>
+            </div>
+        </div>
+        <div id="result-message"></div>
+        <div id="score-board">
+            <p>Wins: <span id="win-score">0</span></p>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
